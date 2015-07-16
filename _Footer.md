@@ -1,0 +1,1 @@
+Copyright (C) MediQ Inc.  Under the GNU General Public Lisence 2.0
